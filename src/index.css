@@ -1,0 +1,50 @@
+*{
+margin: 1;
+padding: 1;
+flex: content;
+align-items: center;
+align-self: center;
+row-gap: initial;
+
+}
+
+body{
+  margin-top: 0;
+  padding: 40px;
+  background: white;
+  align-items:flex-start;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+h2{
+  color: white;
+  align-items: center;
+  padding-bottom: 4px;
+  font-size: 48px;
+}
+button{
+  background-color: transparent;
+  text-align: right;
+  border: none;
+  font-size: 30px;
+  font-family: 'Courier New', Courier, monospace;
+  width: 100%;
+  cursor: pointer;
+}
+
+
+.card-container{
+  max-width: 1024px;
+  margin: 0 auto;
+  text-align: center;
+
+}
+
+.card{
+  border: 1px solid yellow;
+  padding: 10px;
+  margin: 10px;
+  background-color: green;
+  border-radius: 10px;
+  min-height: 100px;
+}
